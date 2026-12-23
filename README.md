@@ -55,10 +55,10 @@
 
 | Project | What it is |
 | --- | --- |
-| 🧊 [davi-diorama](https://github.com/DaviBragaBA/davi-diorama) | Interactive 3D résumé: a Three.js diorama with a GSAP scroll tour and a scripted Q&A · [live](https://davi-diorama.vercel.app) |
+| 🧊 [davi-diorama](https://davi-diorama.vercel.app) | Interactive 3D résumé: a Three.js diorama with a GSAP scroll tour and a scripted Q&A · [live](https://davi-diorama.vercel.app) |
 | 🧰 [fabrica](https://github.com/DaviBragaBA/fabrica) | Portable harness for AI coding agents: ten skills and two agents for grilling ideas, specs, minimal diffs and approval gates |
 | 🧩 [Prompt-Json](https://github.com/DaviBragaBA/Prompt-Json) | Prompt Studio: a short form in, a structured JSON prompt for Cursor or any AI tool out · [live](https://davibragaba.github.io/Prompt-Json/) |
-| 🌐 [meu-portfolio](https://github.com/DaviBragaBA/meu-portfolio) | Résumé site: a statically generated Next.js 16 app in Portuguese and English · [live](https://davi-braga-portfolio.vercel.app) |
+| 🌐 [meu-portfolio](https://davi-braga-portfolio.vercel.app) | Résumé site: a statically generated Next.js 16 app in Portuguese and English · [live](https://davi-braga-portfolio.vercel.app) |
 
 ### In numbers
 
